@@ -2,7 +2,11 @@
 
 -> Install Suricata
 
-Pertama, download versi stabil terbaru dari Suricata dari situs.
+Pertama, perbarui repositori dengan perintah berikut:
+
+`apt-get update`
+
+Selanjutnya, download versi stabil terbaru dari Suricata dari situs.
 Jika tidak, Anda dapat mengunduhnya langsung dengan perintah berikut:
 
 `wget https://www.openinfosecfoundation.org/download/suricata-3.2.tar.gz`
@@ -26,15 +30,6 @@ Selanjutnya, instal Suricata dengan menjalankan perintah berikut:
 Selanjutnya, instal file konfigurasi default suricata dengan perintah berikut:
 
 `make install-conf`
-
-Selanjutnya, perbarui repositori dengan perintah berikut:
-
-`apt-get update`
-
-Repositori up-to-date. Anda dapat menginstal versi stabil terbaru dari Suricata dengan perintah berikut:
-
-`apt-get install suricata suricata-dbg -y`
-
 
 
 -> Konfigurasi Suricata
