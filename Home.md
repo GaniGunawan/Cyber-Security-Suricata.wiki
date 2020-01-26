@@ -5,7 +5,7 @@
 **NIM: D11161046**
 
 
-## Install dan Konfigurasi Suricata di Debian Server dan Attack Menggunakan Metode Brute Force Dengan Tools Hydra di Kali Linux
+## Install dan Konfigurasi Suricata di Debian Server dan Attack Server Menggunakan Metode Brute Force Dengan Tools Hydra di Kali Linux
 
 
 1. 
