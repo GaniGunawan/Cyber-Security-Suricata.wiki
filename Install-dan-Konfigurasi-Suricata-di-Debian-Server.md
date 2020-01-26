@@ -66,9 +66,9 @@ Tambahkan aturan berikut:
 
 `alert tcp any any -> $HOME_NET 23 (msg:"TELNET connection attempt"; sid:1000003; rev:1;)`
 
-Aturan di atas akan menghasilkan peringatan dalam file/var/log/suricata/Fast.log ketika seseorang mencoba ping atau Telnet ke server.
+Aturan di atas akan menghasilkan peringatan dalam file /var/log/suricata/fast.log ketika seseorang mencoba ping atau Telnet ke server.
 
-Selanjutnya, Anda juga akan perlu menentukan path file aturan ini di suricata. yaml:
+Selanjutnya, Anda juga akan perlu menentukan path file aturan ini di suricata.yaml:
 
 `nano /etc/suricata/suricata.yaml`
 
