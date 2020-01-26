@@ -81,8 +81,8 @@ Di bawah bagian Rule-Files, tambahkan baris berikut:
 
 `- test.rules`
 
-Akhirnya, mulai Suricata dalam mode hidup dengan perintah berikut:
+Untuk menjalankan Suricata dalam mode hidup dengan menggunakan perintah berikut:
 
-`/usr/bin/suricata -D -c /etc/suricata/suricata.yaml -i eth0`
+`/usr/bin/suricata -D -c /etc/suricata/suricata.yaml -i ens3`
 
 
