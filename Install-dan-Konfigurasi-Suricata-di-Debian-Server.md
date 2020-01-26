@@ -15,7 +15,7 @@ Setelah download selesai, ekstrak file yang didownload dengan perintah berikut:
 
 `tar -xvzf suricata-3.2.tar.gz`
 
-Selanjutnya, Ubah direktori ke suricata-3,2 dan bangun Suricata dengan kemampuan IPS dengan perintah berikut:
+Selanjutnya, Ubah direktori ke suricata-3,2 dan bangun Suricata dengan kemampuan IDS dengan perintah berikut:
 
 `cd suricata-3.2 `
 
